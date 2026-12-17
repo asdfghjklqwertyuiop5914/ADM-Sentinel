@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ADM-Sentinel — Manipulation Radar</title>
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=4" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -70,7 +71,7 @@
         <p class="eyebrow">LIVE WATCHLIST</p>
         <h2>Manipulation Radar</h2>
         <p class="subtitle">
-          Independent audit list flagging artificially pumped pets, sudden step-chart spikes, and low-demand traps—referenced from public market listings.
+          Independent audit list flagging artificially pumped pets, sudden step-chart spikes, and low-demand traps—click any pet name to view its last 7 recorded value updates.
         </p>
       </div>
 
@@ -84,6 +85,14 @@
       </div>
 
       <div id="cardsGrid" class="cards-grid"></div>
+    </section>
+
+    <!-- PET DETAIL / GRAPH PAGE -->
+    <section id="page-pet" class="page">
+      <div class="pet-detail-top">
+        <button class="back-btn" data-page="radar">&larr; Back to Radar</button>
+      </div>
+      <div id="petDetailContent"></div>
     </section>
 
     <!-- 2026 GUIDE PAGE -->
@@ -117,6 +126,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
