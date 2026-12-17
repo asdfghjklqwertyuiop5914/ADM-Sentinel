@@ -223,7 +223,7 @@ window.addEventListener("hashchange", () => {
   showPage(hash, false);
 });
 
-fetch("data.json?v=6")
+fetch("data.json?v=7")
   .then((res) => res.json())
   .then((data) => {
     allPets = data;
