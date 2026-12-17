@@ -1,6 +1,6 @@
-
 [
   {
+    "id": "alpaca",
     "name": "Alpaca",
     "variant": "FR",
     "status": "Manipulated",
@@ -8,16 +8,37 @@
     "originCost": "150 Robux (Ultra-Rare)",
     "movement": "+21.3% (0.2225 → 0.27)",
     "liquidity": "Low (HTT / Low Organic Demand)",
-    "reason": "Low original Robux cost with minimal natural or preppy demand, yet displaying a steep 6-step uniform chart rise identical to organic risers. Classic pump-and-dump pattern."
+    "reason": "Low original Robux cost with minimal natural or preppy demand, yet displaying a steep 6-step uniform chart rise identical to organic risers. Classic pump-and-dump pattern.",
+    "source": "AMVGG",
+    "history": [
+      { "date": "Dec 11", "value": 0.2225 },
+      { "date": "Dec 12", "value": 0.23 },
+      { "date": "Dec 13", "value": 0.24 },
+      { "date": "Dec 14", "value": 0.25 },
+      { "date": "Dec 15", "value": 0.2575 },
+      { "date": "Dec 16", "value": 0.265 },
+      { "date": "Dec 17", "value": 0.27 }
+    ]
   },
   {
+    "id": "ssbd",
     "name": "Strawberry Shortcake Bat Dragon",
-    "variant": "FR / Neon",
+    "variant": "Regular / Neon / Mega",
     "status": "Watchlist",
     "severity": "medium",
     "originCost": "1,000 Robux (2022 Winter)",
-    "movement": "Cyclical wave fluctuations",
+    "movement": "0.335 → 0.355 peak → 0.265 (-20.9% net)",
     "liquidity": "High (Hype-Driven)",
-    "reason": "Strong genuine demand, but prone to short-term speculative spikes and coordinated value swings. Avoid overpaying at the peak of steep step-ups."
+    "reason": "Strong genuine demand, but prone to short-term speculative spikes and coordinated sell-offs. After jumping to 0.355 on Dec 10 and dropping from 3★ to 2.5★ demand on Dec 12, Regular fell 25.4% from its peak to 0.265 by Dec 16.",
+    "source": "AMVGG",
+    "history": [
+      { "date": "9/12", "value": 0.335, "neon": 0.76, "mega": 2.425 },
+      { "date": "10/12", "value": 0.355, "neon": 0.81, "mega": 2.525 },
+      { "date": "12/12", "value": 0.345, "neon": 0.79, "mega": 2.5 },
+      { "date": "13/12", "value": 0.32, "neon": 0.74, "mega": 2.4 },
+      { "date": "14/12", "value": 0.29, "neon": 0.685, "mega": 2.3 },
+      { "date": "15/12", "value": 0.28, "neon": 0.67, "mega": 2.25 },
+      { "date": "16/12", "value": 0.265, "neon": 0.65, "mega": 2.2 }
+    ]
   }
 ]
