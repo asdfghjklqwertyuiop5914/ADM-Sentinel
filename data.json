@@ -2,22 +2,22 @@
   {
     "id": "alpaca",
     "name": "Alpaca",
-    "variant": "FR",
+    "variant": "Regular / Neon / Mega",
     "status": "Manipulated",
     "severity": "high",
     "originCost": "150 Robux (Ultra-Rare)",
-    "movement": "+21.3% (0.2225 → 0.27)",
+    "movement": "+14.6% (0.24 → 0.275 across 7 updates)",
     "liquidity": "Low (HTT / Low Organic Demand)",
-    "reason": "Low original Robux cost with minimal natural or preppy demand, yet displaying a steep 6-step uniform chart rise identical to organic risers. Classic pump-and-dump pattern.",
+    "reason": "Low original Robux cost with minimal natural or preppy demand, yet displaying a robotic staircase climb across 7 consecutive updates (+0.005 Regular every day from Dec 11 to Dec 16, and +0.01 Neon every day). Classic controlled pump pattern.",
     "source": "AMVGG",
     "history": [
-      { "date": "Dec 11", "value": 0.2225 },
-      { "date": "Dec 12", "value": 0.23 },
-      { "date": "Dec 13", "value": 0.24 },
-      { "date": "Dec 14", "value": 0.25 },
-      { "date": "Dec 15", "value": 0.2575 },
-      { "date": "Dec 16", "value": 0.265 },
-      { "date": "Dec 17", "value": 0.27 }
+      { "date": "10/12", "value": 0.24, "neon": 0.8, "mega": 2.71 },
+      { "date": "11/12", "value": 0.25, "neon": 0.82, "mega": 2.74 },
+      { "date": "12/12", "value": 0.255, "neon": 0.83, "mega": 2.77 },
+      { "date": "13/12", "value": 0.26, "neon": 0.84, "mega": 2.79 },
+      { "date": "14/12", "value": 0.265, "neon": 0.85, "mega": 2.81 },
+      { "date": "15/12", "value": 0.27, "neon": 0.86, "mega": 2.83 },
+      { "date": "16/12", "value": 0.275, "neon": 0.87 }
     ]
   },
   {
