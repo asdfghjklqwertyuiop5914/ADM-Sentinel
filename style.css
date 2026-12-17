@@ -403,3 +403,62 @@ main {
   background: var(--surface);
   padding: 6px;
 }
+
+.pet-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.pet-logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  background: #e8f3fb;
+  flex-shrink: 0;
+}
+
+.detail-title-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pet-logo-lg {
+  width: 72px;
+  height: 72px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  background: #e8f3fb;
+  flex-shrink: 0;
+}
+
+.pet-name-link {
+  appearance: none;
+  -webkit-appearance: none;
+  background: rgba(6, 182, 212, 0.14);
+  border: 1px solid rgba(34, 211, 238, 0.45);
+  color: #22d3ee;
+  padding: 5px 11px;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 1.02rem;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.pet-name-link:hover {
+  background: #22d3ee;
+  color: #0b0b0d;
+  border-color: #22d3ee;
+}
+
+.pet-variant {
+  margin-top: 5px;
+}
