@@ -55,10 +55,13 @@ function renderPetDetail(pet) {
 
   petDetailContent.innerHTML = `
     <div class="detail-header">
-      <div>
-        <p class="eyebrow">LAST 7 RECORDED UPDATES</p>
-        <h2>${pet.name}</h2>
-        <p class="subtitle">${pet.variant}</p>
+      <div class="detail-title-group">
+        ${pet.image ? `<img class="pet-logo-lg" src="${pet.image}" alt="${pet.name}" />` : ""}
+        <div>
+          <p class="eyebrow">LAST 7 RECORDED UPDATES</p>
+          <h2>${pet.name}</h2>
+          <p class="subtitle">${pet.variant}</p>
+        </div>
       </div>
       <span class="badge ${pet.severity}">${pet.status}</span>
     </div>
@@ -86,7 +89,7 @@ function renderPetDetail(pet) {
           <canvas id="petChart"></canvas>
         </div>
         <p class="chart-note">
-          Last 7 recorded value updates (gaps reflect days with no update). Referenced from public listings on ${pet.source || "AMVGG"}.
+          Last 7 recorded Regular value updates (gaps reflect days with no update). Referenced from public listings on ${pet.source || "AMVGG"}.
         </p>
       </div>
       `
@@ -116,7 +119,7 @@ function renderPetDetail(pet) {
       labels: history.map((point) => point.date),
       datasets: [
         {
-          label: `${pet.name} Value`,
+          label: `${pet.name} (Regular)`,
           data: history.map((point) => point.value),
           borderColor: lineColor,
           backgroundColor:
@@ -181,9 +184,12 @@ function renderCards() {
       (pet) => `
       <article class="card">
         <div class="card-top">
-          <div>
-            <button class="pet-name-link" data-open-pet="${pet.id}">${pet.name}</button>
-            <div class="pet-variant">${pet.variant}</div>
+          <div class="pet-identity">
+            ${pet.image ? `<img class="pet-logo" src="${pet.image}" alt="${pet.name}" />` : ""}
+            <div>
+              <button class="pet-name-link" data-open-pet="${pet.id}">${pet.name}</button>
+              <div class="pet-variant">${pet.variant}</div>
+            </div>
           </div>
           <span class="badge ${pet.severity}">${pet.status}</span>
         </div>
@@ -217,7 +223,7 @@ window.addEventListener("hashchange", () => {
   showPage(hash, false);
 });
 
-fetch("data.json?v=5")
+fetch("data.json?v=6")
   .then((res) => res.json())
   .then((data) => {
     allPets = data;
