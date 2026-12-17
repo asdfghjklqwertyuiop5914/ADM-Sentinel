@@ -386,3 +386,20 @@ main {
   background: var(--danger-bg);
   border: 1px solid rgba(239, 68, 68, 0.3);
 }
+.owner-proof {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 28px;
+  align-items: flex-start;
+}
+
+.owner-proof img {
+  max-width: 340px;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 6px;
+}
