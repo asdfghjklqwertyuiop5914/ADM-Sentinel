@@ -245,3 +245,28 @@ filterButtons.forEach((btn) => {
     renderCards();
   });
 });
+// Interactive Guide Quiz
+const quizOptions = document.querySelectorAll(".quiz-option");
+const quizFeedback = document.getElementById("quizFeedback");
+
+if (quizOptions.length > 0 && quizFeedback) {
+  quizOptions.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      quizOptions.forEach((b) => {
+        b.disabled = true;
+        if (b.dataset.answer === "correct") {
+          b.classList.add("correct");
+        }
+      });
+
+      if (btn.dataset.answer === "correct") {
+        quizFeedback.innerHTML =
+          '<strong style="color:#22c55e;">Correct — Mostly fake value.</strong> A robotic +0.005 climb every single day with zero pullbacks on a lower-cost, non-preppy pet is a classic staircase pump.';
+      } else {
+        btn.classList.add("wrong");
+        quizFeedback.innerHTML =
+          '<strong style="color:#ef4444;">Not quite — the correct answer is "Mostly fake value."</strong> Real demand moves unevenly. A robotic +0.005 climb every single day with zero pullbacks on a lower-cost, non-preppy pet is a classic staircase pump.';
+      }
+    });
+  });
+}
