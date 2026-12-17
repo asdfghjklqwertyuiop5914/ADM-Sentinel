@@ -7,15 +7,20 @@ const filterButtons = document.querySelectorAll(".filter-btn");
 const pages = document.querySelectorAll(".page");
 const navLinks = document.querySelectorAll(".nav-link");
 
-function showPage(pageName) {
+function showPage(pageName, updateHash = true) {
   pages.forEach((p) => p.classList.remove("active"));
   navLinks.forEach((link) => link.classList.remove("active"));
 
-  const targetPage = document.getElementById(`page-${pageName}`);
-  if (targetPage) targetPage.classList.add("active");
+  const targetPage = document.getElementById(`page-${pageName}`) || document.getElementById("page-home");
+  const validName = targetPage.id.replace("page-", "");
+  targetPage.classList.add("active");
 
-  const activeLink = document.querySelector(`.nav-link[data-page="${pageName}"]`);
+  const activeLink = document.querySelector(`.nav-link[data-page="${validName}"]`);
   if (activeLink) activeLink.classList.add("active");
+
+  if (updateHash) {
+    window.location.hash = validName;
+  }
 
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -26,6 +31,14 @@ document.querySelectorAll("[data-page]").forEach((el) => {
     showPage(el.dataset.page);
   });
 });
+
+window.addEventListener("hashchange", () => {
+  const hash = window.location.hash.replace("#", "") || "home";
+  showPage(hash, false);
+});
+
+// Load initial page from URL hash (defaults to home)
+showPage(window.location.hash.replace("#", "") || "home", false);
 
 function renderCards() {
   const query = searchInput.value.trim().toLowerCase();
