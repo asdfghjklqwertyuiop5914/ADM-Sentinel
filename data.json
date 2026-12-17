@@ -42,5 +42,27 @@
       { "date": "15/12", "value": 0.28 },
       { "date": "16/12", "value": 0.265 }
     ]
+  },
+  {
+    "id": "cabbit",
+    "name": "Cabbit",
+    "image": "cabbit.png",
+    "variant": "Regular",
+    "status": "Manipulated",
+    "severity": "high",
+    "originCost": "Update origin cost here",
+    "movement": "+18.7% (0.2275 → 0.27 across 7 updates)",
+    "liquidity": "Update liquidity note here",
+    "reason": "Climbed +18.7% across 7 consecutive daily updates (0.2275 to 0.27) with zero pullbacks, mirroring a controlled staircase pump pattern.",
+    "source": "AMVGG",
+    "history": [
+      { "date": "10/12", "value": 0.2275 },
+      { "date": "11/12", "value": 0.235 },
+      { "date": "12/12", "value": 0.24 },
+      { "date": "13/12", "value": 0.25 },
+      { "date": "14/12", "value": 0.255 },
+      { "date": "15/12", "value": 0.265 },
+      { "date": "16/12", "value": 0.27 }
+    ]
   }
 ]
