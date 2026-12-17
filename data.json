@@ -2,28 +2,30 @@
   {
     "id": "alpaca",
     "name": "Alpaca",
-    "variant": "Regular / Neon / Mega",
+    "image": "alpaca.png",
+    "variant": "Regular",
     "status": "Manipulated",
     "severity": "high",
     "originCost": "150 Robux (Ultra-Rare)",
     "movement": "+14.6% (0.24 → 0.275 across 7 updates)",
-    "liquidity": "Low (HTT / Low Organic Demand)",
-    "reason": "Low original Robux cost with minimal natural or preppy demand, yet displaying a robotic staircase climb across 7 consecutive updates (+0.005 Regular every day from Dec 11 to Dec 16, and +0.01 Neon every day). Classic controlled pump pattern.",
+    "liquidity": "Medium-Low (Not Preppy / Lower Cost to Obtain)",
+    "reason": "Exotic pet, though not preppy and not particularly rare given its lower original Robux cost (150 Robux). Despite that, its Regular value displays a robotic staircase climb across 7 consecutive updates (+0.005 every day from Dec 11 to Dec 16).",
     "source": "AMVGG",
     "history": [
-      { "date": "10/12", "value": 0.24, "neon": 0.8, "mega": 2.71 },
-      { "date": "11/12", "value": 0.25, "neon": 0.82, "mega": 2.74 },
-      { "date": "12/12", "value": 0.255, "neon": 0.83, "mega": 2.77 },
-      { "date": "13/12", "value": 0.26, "neon": 0.84, "mega": 2.79 },
-      { "date": "14/12", "value": 0.265, "neon": 0.85, "mega": 2.81 },
-      { "date": "15/12", "value": 0.27, "neon": 0.86, "mega": 2.83 },
-      { "date": "16/12", "value": 0.275, "neon": 0.87 }
+      { "date": "10/12", "value": 0.24 },
+      { "date": "11/12", "value": 0.25 },
+      { "date": "12/12", "value": 0.255 },
+      { "date": "13/12", "value": 0.26 },
+      { "date": "14/12", "value": 0.265 },
+      { "date": "15/12", "value": 0.27 },
+      { "date": "16/12", "value": 0.275 }
     ]
   },
   {
     "id": "ssbd",
     "name": "Strawberry Shortcake Bat Dragon",
-    "variant": "Regular / Neon / Mega",
+    "image": "ssbd.png",
+    "variant": "Regular",
     "status": "Watchlist",
     "severity": "medium",
     "originCost": "1,000 Robux (2022 Winter)",
@@ -32,13 +34,13 @@
     "reason": "Strong genuine demand, but prone to short-term speculative spikes and coordinated sell-offs. After jumping to 0.355 on Dec 10 and dropping from 3★ to 2.5★ demand on Dec 12, Regular fell 25.4% from its peak to 0.265 by Dec 16.",
     "source": "AMVGG",
     "history": [
-      { "date": "9/12", "value": 0.335, "neon": 0.76, "mega": 2.425 },
-      { "date": "10/12", "value": 0.355, "neon": 0.81, "mega": 2.525 },
-      { "date": "12/12", "value": 0.345, "neon": 0.79, "mega": 2.5 },
-      { "date": "13/12", "value": 0.32, "neon": 0.74, "mega": 2.4 },
-      { "date": "14/12", "value": 0.29, "neon": 0.685, "mega": 2.3 },
-      { "date": "15/12", "value": 0.28, "neon": 0.67, "mega": 2.25 },
-      { "date": "16/12", "value": 0.265, "neon": 0.65, "mega": 2.2 }
+      { "date": "9/12", "value": 0.335 },
+      { "date": "10/12", "value": 0.355 },
+      { "date": "12/12", "value": 0.345 },
+      { "date": "13/12", "value": 0.32 },
+      { "date": "14/12", "value": 0.29 },
+      { "date": "15/12", "value": 0.28 },
+      { "date": "16/12", "value": 0.265 }
     ]
   }
 ]
