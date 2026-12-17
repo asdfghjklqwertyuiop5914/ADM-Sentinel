@@ -64,5 +64,27 @@
       { "date": "15/12", "value": 0.265 },
       { "date": "16/12", "value": 0.27 }
     ]
+  },
+  {
+    "id": "ccbd",
+    "name": "Chocolate Chip Bat Dragon",
+    "image": "ccbd.png",
+    "variant": "Regular",
+    "status": "Watchlist",
+    "severity": "medium",
+    "originCost": "1,000 Robux (2023 Winter)",
+    "movement": "0.29 → 0.305 peak → 0.23 (-20.7% net)",
+    "liquidity": "High (Hype-Driven)",
+    "reason": "Follows almost the same hype-and-pullback wave as SSBD. After jumping to 0.305 on Dec 10 and dropping from 3★ to 2.5★ demand on Dec 12, Regular fell 24.6% from its peak to 0.23 by Dec 16.",
+    "source": "AMVGG",
+    "history": [
+      { "date": "9/12", "value": 0.29 },
+      { "date": "10/12", "value": 0.305 },
+      { "date": "12/12", "value": 0.295 },
+      { "date": "13/12", "value": 0.27 },
+      { "date": "14/12", "value": 0.25 },
+      { "date": "15/12", "value": 0.24 },
+      { "date": "16/12", "value": 0.23 }
+    ]
   }
 ]
