@@ -9,54 +9,95 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <div class="logo">
+      <div class="logo" data-page="home">
         <span class="dot"></span>
         <h1>ADM-SENTINEL</h1>
       </div>
       <nav class="nav-links">
-        <a href="#radar">Radar</a>
-        <a href="#about">About</a>
-        <a href="#guide">2026 Guide</a>
+        <a href="#home" class="nav-link active" data-page="home">Home</a>
+        <a href="#radar" class="nav-link" data-page="radar">Radar</a>
+        <a href="#guide" class="nav-link" data-page="guide">2026 Guide</a>
+        <a href="#about" class="nav-link" data-page="about">About</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero">
-      <p class="eyebrow">ADOPT ME! ANTI-MANIPULATION RADAR</p>
-      <h2>Don't Buy the Bubble.</h2>
-      <p class="subtitle">
-        Independent watchlist flagging artificially pumped pets, sudden step-chart spikes, and low-demand traps—referenced from public market listings.
-      </p>
-    </section>
+    <!-- HOME / MAIN PAGE -->
+    <section id="page-home" class="page active">
+      <div class="hero">
+        <p class="eyebrow">ADOPT ME! ANTI-MANIPULATION AUDIT</p>
+        <h2>Don't Buy the Bubble.</h2>
+        <p class="lead">
+          Trading in 2026 Adopt Me! is more challenging than ever due to widespread value manipulation. Sentinel audits pets whose stated values on value websites have detached from what players actually trade them for, grades how likely that gap is engineered, and breaks down the evidence pet by pet.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" data-page="radar">Enter the Radar</button>
+          <button class="btn-secondary" data-page="guide">Read 2026 Guide</button>
+        </div>
+      </div>
 
-    <section id="radar" class="controls">
-      <input type="text" id="searchInput" placeholder="Search flagged pets (e.g., Alpaca)..." />
-      <div class="filter-buttons">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="high">Manipulated</button>
-        <button class="filter-btn" data-filter="medium">Watchlist</button>
+      <div class="pillars">
+        <div class="pillar-card">
+          <span class="pillar-num">01</span>
+          <h3>Detect</h3>
+          <p>Spot pets whose website numbers suddenly jump ahead of organic in-game demand.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">02</span>
+          <h3>Grade</h3>
+          <p>Classify each gap by how likely it is artificially engineered versus genuine hype.</p>
+        </div>
+        <div class="pillar-card">
+          <span class="pillar-num">03</span>
+          <h3>Explain</h3>
+          <p>Walk through the origin cost, chart movement, and real liquidity evidence pet by pet.</p>
+        </div>
       </div>
     </section>
 
-    <section id="cardsGrid" class="cards-grid">
-      <!-- Populated dynamically by script.js -->
+    <!-- RADAR PAGE -->
+    <section id="page-radar" class="page">
+      <div class="page-header">
+        <p class="eyebrow">LIVE WATCHLIST</p>
+        <h2>Manipulation Radar</h2>
+        <p class="subtitle">
+          Independent audit list flagging artificially pumped pets, sudden step-chart spikes, and low-demand traps—referenced from public market listings.
+        </p>
+      </div>
+
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search flagged pets (e.g., Alpaca)..." />
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="high">Manipulated</button>
+          <button class="filter-btn" data-filter="medium">Watchlist</button>
+        </div>
+      </div>
+
+      <div id="cardsGrid" class="cards-grid"></div>
     </section>
 
-    <section id="guide" class="info-section">
-      <p class="eyebrow">COMING SOON</p>
-      <h3>2026 Beginner Trading Guide Booklet</h3>
-      <p class="muted">
-        A practical survival guide covering market reality, why liquidity beats website numbers, how to spot step-chart manipulation, and setting a realistic retirement goal.
-      </p>
+    <!-- 2026 GUIDE PAGE -->
+    <section id="page-guide" class="page">
+      <div class="page-header">
+        <p class="eyebrow">COMING SOON</p>
+        <h2>2026 Beginner Trading Guide Booklet</h2>
+        <p class="subtitle">
+          A practical survival guide covering market reality, why liquidity beats website numbers, how to spot step-chart manipulation, and setting a realistic retirement goal.
+        </p>
+      </div>
     </section>
 
-    <section id="about" class="info-section">
-      <p class="eyebrow">ABOUT THE OWNER</p>
-      <h3>BACKGROUND OF THE OWNER</h3>
-      <p class="muted">
-        Sentinel is run by an experienced Adopt Me trader who got tired of seeing new traders lose out to bursting bubbles. As an active value helper on Discord in 2023 and 2024, the owner helped hundreds of players avoid trading traps—and climbed from a regular Alicorn to a Neon Bat Dragon in just 800 hours of trading.
-      </p>
+    <!-- ABOUT PAGE -->
+    <section id="page-about" class="page">
+      <div class="page-header">
+        <p class="eyebrow">ABOUT THE OWNER</p>
+        <h2>BACKGROUND OF THE OWNER</h2>
+        <p class="subtitle">
+          Sentinel is run by an experienced Adopt Me trader who got tired of seeing new traders lose out to bursting bubbles. As an active value helper on Discord in 2023 and 2024, the owner helped hundreds of players avoid trading traps—and climbed from a regular Alicorn to a Neon Bat Dragon in just 800 hours of trading.
+        </p>
+      </div>
     </section>
   </main>
 
