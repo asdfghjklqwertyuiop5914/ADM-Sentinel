@@ -4,6 +4,28 @@ let currentFilter = "all";
 const cardsGrid = document.getElementById("cardsGrid");
 const searchInput = document.getElementById("searchInput");
 const filterButtons = document.querySelectorAll(".filter-btn");
+const pages = document.querySelectorAll(".page");
+const navLinks = document.querySelectorAll(".nav-link");
+
+function showPage(pageName) {
+  pages.forEach((p) => p.classList.remove("active"));
+  navLinks.forEach((link) => link.classList.remove("active"));
+
+  const targetPage = document.getElementById(`page-${pageName}`);
+  if (targetPage) targetPage.classList.add("active");
+
+  const activeLink = document.querySelector(`.nav-link[data-page="${pageName}"]`);
+  if (activeLink) activeLink.classList.add("active");
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.querySelectorAll("[data-page]").forEach((el) => {
+  el.addEventListener("click", (e) => {
+    e.preventDefault();
+    showPage(el.dataset.page);
+  });
+});
 
 function renderCards() {
   const query = searchInput.value.trim().toLowerCase();
