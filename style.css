@@ -672,3 +672,113 @@ main {
   line-height: 1.75;
   margin-bottom: 10px;
 }
+.guide-chapter {
+  margin-bottom: 28px;
+}
+
+.guide-chapter h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 20px 0 8px;
+}
+
+.guide-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin: 12px 0 18px;
+}
+
+.guide-step-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.step-label {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #22d3ee;
+  margin-bottom: 6px;
+}
+
+.guide-step-card h5 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.guide-step-card p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.case-study-box {
+  background: var(--danger-bg);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 18px;
+}
+
+.case-eyebrow {
+  color: var(--danger);
+  margin-bottom: 4px;
+}
+
+.case-study-box h4 {
+  margin: 0 0 14px;
+  font-size: 1.2rem;
+}
+
+.case-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.case-stat {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 170px;
+}
+
+.case-stat span {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.case-stat.peak strong {
+  font-size: 1.15rem;
+  color: var(--warn);
+}
+
+.case-stat.now strong {
+  font-size: 1.15rem;
+  color: var(--danger);
+}
+
+.case-arrow {
+  font-size: 1.3rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.case-note {
+  font-size: 0.92rem;
+  color: #f3f4f6;
+  margin-bottom: 0;
+}
