@@ -246,23 +246,24 @@ filterButtons.forEach((btn) => {
   });
 });
 // Interactive Guide Quiz — Chapter 01 (Alpaca)
-const quizOptions = document.querySelectorAll(".quiz-option:not([data-quiz])");
-const quizFeedback = document.getElementById("quizFeedback");
+const alpacaQuiz = document.getElementById("alpacaQuiz");
+if (alpacaQuiz) {
+  const buttons = alpacaQuiz.querySelectorAll(".quiz-option");
+  const feedback = document.getElementById("quizFeedback");
 
-if (quizOptions.length > 0 && quizFeedback) {
-  quizOptions.forEach((btn) => {
+  buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      quizOptions.forEach((b) => {
+      buttons.forEach((b) => {
         b.disabled = true;
         if (b.dataset.answer === "correct") b.classList.add("correct");
       });
 
       if (btn.dataset.answer === "correct") {
-        quizFeedback.innerHTML =
+        feedback.innerHTML =
           '<strong style="color:#22c55e;">Correct — Mostly fake value.</strong> A robotic +0.005 climb every single day with zero pullbacks on a lower-cost, non-preppy pet is a classic staircase pump.';
       } else {
         btn.classList.add("wrong");
-        quizFeedback.innerHTML =
+        feedback.innerHTML =
           '<strong style="color:#ef4444;">Not quite — the correct answer is "Mostly fake value."</strong> Real demand moves unevenly. A robotic +0.005 climb every single day with zero pullbacks on a lower-cost, non-preppy pet is a classic staircase pump.';
       }
     });
@@ -270,11 +271,12 @@ if (quizOptions.length > 0 && quizFeedback) {
 }
 
 // Interactive Guide Quizzes — Chapter 03 (Liquidity)
-function setupQuiz(quizKey, feedbackId, correctMsg, wrongMsg) {
-  const buttons = document.querySelectorAll(`.quiz-option[data-quiz="${quizKey}"]`);
+function setupScopedQuiz(containerId, feedbackId, correctMsg, wrongMsg) {
+  const container = document.getElementById(containerId);
   const feedback = document.getElementById(feedbackId);
-  if (buttons.length === 0 || !feedback) return;
+  if (!container || !feedback) return;
 
+  const buttons = container.querySelectorAll(".quiz-option");
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
       buttons.forEach((b) => {
@@ -292,15 +294,15 @@ function setupQuiz(quizKey, feedbackId, correctMsg, wrongMsg) {
   });
 }
 
-setupQuiz(
-  "liq1",
+setupScopedQuiz(
+  "liquidityQuiz1",
   "liq1Feedback",
   '<strong style="color:#22c55e;">Correct — Fair.</strong> Even though the calculator shows -0.0075, Cow has much higher liquidity than Parrot because it is more affordable and consistently holds some of the highest demand in the game. Cows are easier to flip for overpays—and can even pull higher overpays overall. Using Border Collie as the add is also smart since it only has decent demand rather than crazy demand.',
   '<strong style="color:#ef4444;">Not quite — this trade is actually Fair.</strong> Raw numbers (-0.0075) don\'t tell the full story. Cow has higher liquidity than Parrot because it is more affordable with top-tier demand, making overpays easier and potentially higher. Using Border Collie as the add is a smart move since it only has decent demand instead of crazy demand.'
 );
 
-setupQuiz(
-  "liq2",
+setupScopedQuiz(
+  "liquidityQuiz2",
   "liq2Feedback",
   '<strong style="color:#22c55e;">Correct.</strong> OG pets like Parrot are stable, so their value increases slowly. Traders downgrade them into exotics when they want to gamble for faster value growth—taking on higher risk for potentially bigger gains.',
   '<strong style="color:#ef4444;">Not quite — the best answer is the 3rd option.</strong> Because Parrot is an OG pet, its value rises slowly. Downgrading into exotics is usually a gamble for greater value increase over time.'
