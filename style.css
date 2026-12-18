@@ -782,3 +782,31 @@ main {
   color: #f3f4f6;
   margin-bottom: 0;
 }
+/* CHAPTER 03 — INLINE QUIZZES */
+.quiz-inline {
+  background: var(--bg);
+  margin: 18px 0 22px;
+}
+
+.quiz-image {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin: 8px 0 14px;
+  display: block;
+}
+
+.quiz-options-stacked {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.quiz-option-sm {
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: left;
+  padding: 10px 14px;
+}
