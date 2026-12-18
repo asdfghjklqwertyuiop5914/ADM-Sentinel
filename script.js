@@ -307,6 +307,3 @@ setupScopedQuiz(
   '<strong style="color:#22c55e;">Correct.</strong> OG pets like Parrot are stable, so their value increases slowly. Traders downgrade them into exotics when they want to gamble for faster value growth—taking on higher risk for potentially bigger gains.',
   '<strong style="color:#ef4444;">Not quite — the best answer is the 3rd option.</strong> Because Parrot is an OG pet, its value rises slowly. Downgrading into exotics is usually a gamble for greater value increase over time.'
 );
-    });
-  });
-}
