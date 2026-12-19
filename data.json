@@ -7,18 +7,18 @@
     "status": "Manipulated",
     "severity": "high",
     "originCost": "150 Robux (Ultra-Rare)",
-    "movement": "+14.6% (0.24 → 0.275 across 7 updates)",
+    "movement": "+16.0% (0.25 → 0.29 across 7 updates)",
     "liquidity": "Medium-Low (Not Preppy / Lower Cost to Obtain)",
     "reason": "Exotic pet, though not preppy and not particularly rare given its lower original Robux cost (150 Robux). Despite that, its Regular value displays a robotic staircase climb across 7 consecutive updates (+0.005 every day from Dec 11 to Dec 16).",
     "source": "AMVGG",
     "history": [
-      { "date": "10/12", "value": 0.24 },
       { "date": "11/12", "value": 0.25 },
       { "date": "12/12", "value": 0.255 },
       { "date": "13/12", "value": 0.26 },
       { "date": "14/12", "value": 0.265 },
       { "date": "15/12", "value": 0.27 },
-      { "date": "16/12", "value": 0.275 }
+      { "date": "16/12", "value": 0.275 },
+      { "date": "18/12", "value": 0.29 }
     ]
   },
   {
@@ -51,18 +51,18 @@
     "status": "Watchlist",
     "severity": "medium",
     "originCost": "490 Robux (Cherry Blossom Festival (2025))",
-    "movement": "+18.7% (0.2275 → 0.27 across 7 updates)",
+    "movement": "+21.3% (0.235 → 0.285 across 7 updates)",
     "liquidity": "Medium-High (Exotic / Preppy / Good Demand)",
     "reason": "Climbed +18.7% across 7 consecutive updates (0.2275 to 0.27) with no pullbacks. Because Cabbit is exotic, preppy, and has genuine demand, the rise is less suspicious than low-demand staircase pumps—but the nonstop climb still carries pullback risk.",
     "source": "AMVGG",
     "history": [
-      { "date": "10/12", "value": 0.2275 },
       { "date": "11/12", "value": 0.235 },
       { "date": "12/12", "value": 0.24 },
       { "date": "13/12", "value": 0.25 },
       { "date": "14/12", "value": 0.255 },
       { "date": "15/12", "value": 0.265 },
-      { "date": "16/12", "value": 0.27 }
+      { "date": "16/12", "value": 0.27 },
+      { "date": "18/12", "value": 0.285 }
     ]
   },
   {
