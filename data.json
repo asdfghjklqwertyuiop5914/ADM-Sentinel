@@ -53,7 +53,7 @@
     "originCost": "490 Robux (Cherry Blossom Festival (2025))",
     "movement": "+21.3% (0.235 → 0.285 across 7 updates)",
     "liquidity": "Medium-High (Exotic / Preppy / Good Demand)",
-    "reason": "Climbed +18.7% across 7 consecutive updates (0.2275 to 0.27) with no pullbacks. Because Cabbit is exotic, preppy, and has genuine demand, the rise is less suspicious than low-demand staircase pumps—but the nonstop climb still carries pullback risk.",
+    "reason": "Climbed +21.3% across 7 consecutive updates (0.235 to 0.285) with no pullbacks. Because Cabbit is exotic, preppy, and has genuine demand, the rise is less suspicious than low-demand staircase pumps—but the nonstop climb still carries pullback risk.",
     "source": "AMVGG",
     "history": [
       { "date": "11/12", "value": 0.235 },
@@ -86,9 +86,8 @@
       { "date": "15/12", "value": 0.24 },
       { "date": "16/12", "value": 0.23 }
     ]
-  }
-]
-{
+  },
+  {
     "id": "giant-panda",
     "name": "Giant Panda",
     "image": "giant-panda.png",
@@ -110,3 +109,4 @@
       { "date": "18/12", "value": 15.9 }
     ]
   }
+]
